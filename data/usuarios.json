@@ -1,0 +1,5 @@
+[
+  { "cenario": "usuário padrão", "usuario": "standard_user", "senha": "secret_sauce", "esperado": "sucesso" },
+  { "cenario": "usuário bloqueado", "usuario": "locked_out_user", "senha": "secret_sauce", "esperado": "Sorry, this user has been locked out." },
+  { "cenario": "senha inválida", "usuario": "standard_user", "senha": "senha_errada", "esperado": "Username and password do not match any user in this service" }
+]
